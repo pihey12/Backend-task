@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+npm-debug.log*
+
+# build output
+dist/
+
+# local environment / data
+.env
+data.db*
+
+# misc
+*.sqlite
